@@ -21,3 +21,7 @@
   .hero-links a{color:var(--teal)}.hero-links .button{background:#17695f;color:white}
   .hero-art{padding:18px;border:1px solid #d7e6e0;background:#0d2734;border-radius:12px;box-shadow:0 12px 34px #0d273415}
 }
+
+/* Research areas and selected experience */
+.focus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:40px}.focus-grid article{border:1px solid var(--line);border-radius:8px;padding:24px 20px}.focus-grid h3{margin:10px 0 9px}.focus-grid p{font-size:.94rem}.experience-heading{margin-bottom:14px}.pub-group{margin:30px 0 12px;color:var(--ink);font-size:1.05rem}.pub-group:first-of-type{margin-top:0}.publications{margin-bottom:26px}
+@media(max-width:740px){.focus-grid{grid-template-columns:1fr;gap:10px;margin-bottom:30px}.focus-grid article{padding:20px}}
